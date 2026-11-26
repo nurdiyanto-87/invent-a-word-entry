@@ -3,7 +3,8 @@
 
 Writes one invented word plus its one-line definition to /output/entry.txt.
 The word: "miswave" — waving back at a stranger who was waving at the
-person behind you. A small, universal moment English has no word for.
+person behind you. A small, universal moment English has no word for:
+the wave is already out before you realise it was never meant for you.
 """
 
 import os
